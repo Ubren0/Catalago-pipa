@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "id": "newsletter-2026-12-19",
+      "title": "Newsletter do Breno — 19/12/2026",
+      "author": "Pipa",
+      "description": "Edição de sábado: Brasa Alta, IA, música, cultura no ES e fantasia.",
+      "url": "https://raw.githubusercontent.com/Ubren0/Catalago-pipa/main/livros/newsletter-2026-12-19.epub"
+    },
+    {
       "id": "pacote-xt-estreia",
       "title": "Pacote de estreia do XT",
       "author": "Pipa",
