@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": "ingles-do-dia-2026-12-20",
+      "title": "Inglês do dia: The Warm Hammer",
+      "author": "Pipa",
+      "description": "História curtinha de forja em inglês simples, com 5 palavras novas e 3 perguntinhas. 20/12/2026.",
+      "url": "https://muse.ai/files/1448309075041234/1523948676287454/lewf25j4v7d5v5buznrho69a/ingles-do-dia-2026-12-20.epub"
+    },
+    {
+      "id": "newsletter-2026-12-20",
+      "title": "Newsletter do Breno — 20/12/2026",
+      "author": "Pipa",
+      "description": "Edição de domingo: Brasa Alta, IA, Cube Baby, Nárnia, fé e Jujutsu.",
+      "url": "https://muse.ai/files/1448309075041234/1816015122824781/kc0gmjnl9qmzxu5abzkxh5cg/newsletter-2026-12-20.epub"
+    },
+    {
+      "id": "pra-voce-um-novo-mundo",
+      "title": "Pra você: Um novo mundo",
+      "author": "Guilherme Read Cabral",
+      "description": "Ficção científica em português de 1895: um mundo escondido nas profundezas, com ciência e imaginação — vizinho do Andy Weir e de isekai. Grátis, domínio público (Project Gutenberg). Ortografia da época.",
+      "url": "https://www.gutenberg.org/cache/epub/31573/pg31573-images.epub"
+    },
+    {
+      "id": "pra-voce-era-uma-vez",
+      "title": "Pra você: Era uma vez...",
+      "author": "Júlia Lopes de Almeida",
+      "description": "Conto de fadas brasileiro: uma princesa mimada, três cegos e viagens ao fundo do mar, ao espaço e à floresta. Fantasia com lição de empatia, no clima de Nárnia. Grátis, domínio público (Project Gutenberg).",
+      "url": "https://www.gutenberg.org/cache/epub/69239/pg69239-images.epub"
+    },
+    {
       "id": "pra-voce-da-terra-a-lua",
       "title": "Pra você: Da Terra à Lua",
       "author": "Júlio Verne",
