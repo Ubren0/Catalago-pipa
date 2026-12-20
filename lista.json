@@ -1,6 +1,41 @@
 {
   "items": [
     {
+      "id": "pra-voce-da-terra-a-lua",
+      "title": "Pra você: Da Terra à Lua",
+      "author": "Júlio Verne",
+      "description": "Ficção científica com ciência de verdade no meio, no espírito do Andy Weir que você curte.",
+      "url": "https://muse.ai/files/1448309075041234/1907382383603917/oldc8stgm2smlnw4hbro4e33/da-terra-a-lua.epub"
+    },
+    {
+      "id": "pra-voce-contos-phantasticos",
+      "title": "Pra você: Contos Phantasticos",
+      "author": "Teófilo Braga",
+      "description": "Contos de fantasia e lenda em português, pra quem vive de história RPG e isekai.",
+      "url": "https://muse.ai/files/1448309075041234/1197009989393696/0v4qvnmdej2b3wncvnn2zkde/contos-phantasticos.epub"
+    },
+    {
+      "id": "pra-voce-historias-reis-principes",
+      "title": "Pra você: Histórias de Reis e Príncipes",
+      "author": "Alberto Pimentel",
+      "description": "Reinos, príncipes e aventura clássica, vizinho de Nárnia e Percy Jackson no seu gosto.",
+      "url": "https://muse.ai/files/1448309075041234/1117643244563704/liszfxxgp7qu6vngc3y2brjd/historias-reis-principes.epub"
+    },
+    {
+      "id": "pra-voce-biblia-sagrada",
+      "title": "Pra você: A Bíblia Sagrada",
+      "author": "Tradução clássica em português",
+      "description": "Velho e Novo Testamento completos no XT, pra sua leitura de fé de todo dia.",
+      "url": "https://muse.ai/files/1448309075041234/1516868430620699/7m5rkvaxf1c1v3aaf9vafrhj/biblia-sagrada.epub"
+    },
+    {
+      "id": "pra-voce-wizard-of-oz",
+      "title": "Pra você: The Wonderful Wizard of Oz (inglês fácil)",
+      "author": "L. Frank Baum",
+      "description": "Fantasia em inglês simples e curto, perfeito pra meta de inglês de 2027.",
+      "url": "https://muse.ai/files/1448309075041234/2755641984853412/p2zkkhmbntwrgzl8fq18c72e/wonderful-wizard-oz.epub"
+    },
+    {
       "id": "newsletter-2026-12-19",
       "title": "Newsletter do Breno — 19/12/2026",
       "author": "Pipa",
