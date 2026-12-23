@@ -1,32 +1,3 @@
 {
-  "items": [
-    {
-      "id": "ingles-do-dia-2026-12-22",
-      "title": "Inglês do dia: The Lantern in the Narrow Street",
-      "author": "Pipa",
-      "description": "História curtinha de fantasia em inglês simples: Nilo, uma lanterna na rua estreita e uma promessa de música. 5 palavras novas e 3 perguntinhas. 22/12/2026.",
-      "url": "https://muse.ai/files/1448309075041234/1652739879334697/as3gh1cuefv8gr6lexcukv2c/ingles-do-dia-2026-12-22.epub"
-    },
-    {
-      "id": "newsletter-2026-12-22",
-      "title": "Newsletter do Breno — 22/12/2026",
-      "author": "Pipa",
-      "description": "Edição de terça, 22/12/2026.",
-      "url": "https://muse.ai/files/1448309075041234/1167161689281287/7jmakro4sdpufr86h7pde8wj/newsletter-2026-12-22.epub"
-    },
-    {
-      "id": "pra-voce-the-princess-and-the-goblin",
-      "title": "Pra você: The Princess and the Goblin (inglês)",
-      "author": "George MacDonald",
-      "description": "Fantasia em inglês do autor que inspirou C. S. Lewis: a princesa Irene, o mineiro Curdie e os goblins debaixo da montanha. Capítulos curtos, um degrau pra meta de 2027. Grátis, domínio público (Project Gutenberg). Indicação de 22/12/2026.",
-      "url": "https://www.gutenberg.org/cache/epub/708/pg708-images.epub"
-    },
-    {
-      "id": "pra-voce-perolas-e-diamantes",
-      "title": "Pra você: Pérolas e Diamantes",
-      "author": "Irmãos Grimm",
-      "description": "Contos de fadas dos Grimm em português: reinos, florestas e magia clássica, vizinho de Nárnia no seu gosto. Grátis, domínio público (Project Gutenberg). Ortografia da época (1908). Indicação de 22/12/2026.",
-      "url": "https://www.gutenberg.org/cache/epub/30510/pg30510-images.epub"
-    }
-  ]
+  "items": []
 }
