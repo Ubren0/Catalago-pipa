@@ -1,18 +1,25 @@
 {
   "items": [
     {
-      "id": "pra-voce-a-christmas-carol-2026-12-24",
-      "title": "Pra você: A Christmas Carol (inglês)",
-      "author": "Charles Dickens",
-      "description": "Indicação de 24/12/2026. Véspera de Natal: Scrooge, um homem duro, é visitado por três espíritos e tem a chance de mudar de vida — fantasia com fé, arrependimento e generosidade. Em inglês, pra meta de 2027 (leia sem pressa, pelo contexto). Grátis, domínio público (Project Gutenberg #46).",
-      "url": "https://www.gutenberg.org/cache/epub/46/pg46-images.epub"
+      "id": "newsletter-2026-12-25",
+      "title": "Newsletter do Breno — 25/12/2026",
+      "author": "Pipa",
+      "description": "Edição de Natal: Ep. 3 do Brasa Alta no ar, Claude salvando login (beta EUA), Orquestra Jovem Capixaba na Praça do Papa, Greta Gerwig defendendo a voz do Aslan e devocional grátis no Kindle.",
+      "url": "https://muse.ai/files/1448309075041234/1793359355092091/oeqz7w7n0rzkk3c5aot4c4vx/newsletter-2026-12-25.epub"
     },
     {
-      "id": "pra-voce-contos-eca-de-queiros-2026-12-24",
-      "title": "Pra você: Contos, de Eça de Queirós",
-      "author": "Eça de Queirós",
-      "description": "Indicação de 24/12/2026. Contos em português pra véspera de Natal: inclui 'O suave milagre!', 'Frei Genebro' e 'Adão e Eva no Paraíso' — fé e fantasia em histórias curtas. Grátis, domínio público (Project Gutenberg #31347). Ortografia da época.",
-      "url": "https://www.gutenberg.org/cache/epub/31347/pg31347-images.epub"
+      "id": "pra-voce-the-gift-of-the-magi-2026-12-25",
+      "title": "Pra você: The Gift of the Magi (inglês)",
+      "author": "O. Henry",
+      "description": "Indicação de 25/12/2026. Dia de Natal: um casal pobre, Della e Jim, abre mão do que mais ama para presentear um ao outro — conto curto sobre generosidade e sacrifício, com os Reis Magos no título. Em inglês, pra meta de 2027 (curto, dá pra ler pelo contexto). Grátis, domínio público (Project Gutenberg #7256).",
+      "url": "https://www.gutenberg.org/cache/epub/7256/pg7256-images.epub"
+    },
+    {
+      "id": "pra-voce-alice-no-pais-das-maravilhas-2026-12-25",
+      "title": "Pra você: Alice's Adventures in Wonderland (inglês)",
+      "author": "Lewis Carroll",
+      "description": "Indicação de 25/12/2026. Fantasia clássica: Alice segue o Coelho Branco e cai num mundo de lógica maluca, gatos que somem e chá com o Chapeleiro — raiz de muita fantasia/isekai que veio depois. Em inglês, pra meta de 2027 (vocabulário mais puxado; leia um capítulo por vez, pelo contexto). Grátis, domínio público (Project Gutenberg #11).",
+      "url": "https://www.gutenberg.org/cache/epub/11/pg11-images.epub"
     }
   ]
 }
